@@ -1,0 +1,85 @@
+export const GAME_QUESTIONS = [
+  {
+    text: 'Which planet is known as the Red Planet?',
+    options: ['Venus', 'Mars', 'Jupiter', 'Saturn'],
+    correct: 1,
+    timeLimit: 20,
+    points: 1000,
+  },
+  {
+    text: 'What is the largest ocean on Earth?',
+    options: ['Atlantic Ocean', 'Indian Ocean', 'Pacific Ocean', 'Arctic Ocean'],
+    correct: 2,
+    timeLimit: 15,
+    points: 1000,
+  },
+  {
+    text: 'In programming, what does HTML stand for?',
+    options: [
+      'HyperText Markup Language',
+      'HighTech Modern Language',
+      'Hyperlink Text Management Language',
+      'Home Tool Markup Language',
+    ],
+    correct: 0,
+    timeLimit: 20,
+    points: 1500,
+  },
+  {
+    text: 'Who painted the Mona Lisa?',
+    options: ['Vincent van Gogh', 'Pablo Picasso', 'Leonardo da Vinci', 'Claude Monet'],
+    correct: 2,
+    timeLimit: 15,
+    points: 1000,
+  },
+  {
+    text: 'What is the chemical symbol for gold?',
+    options: ['Go', 'Gd', 'Au', 'Ag'],
+    correct: 2,
+    timeLimit: 10,
+    points: 1000,
+  },
+  {
+    text: 'Which language is primarily spoken in Brazil?',
+    options: ['Spanish', 'Portuguese', 'French', 'Italian'],
+    correct: 1,
+    timeLimit: 15,
+    points: 1000,
+  },
+  {
+    text: 'How many bits are in a byte?',
+    options: ['4', '8', '16', '32'],
+    correct: 1,
+    timeLimit: 10,
+    points: 1000,
+  },
+  {
+    text: 'What is the fastest land animal?',
+    options: ['Lion', 'Cheetah', 'Horse', 'Greyhound'],
+    correct: 1,
+    timeLimit: 15,
+    points: 1000,
+  },
+  {
+    text: 'Which company created the iPhone?',
+    options: ['Google', 'Samsung', 'Apple', 'Microsoft'],
+    correct: 2,
+    timeLimit: 10,
+    points: 500,
+  },
+  {
+    text: 'What year did humans first land on the Moon?',
+    options: ['1965', '1969', '1972', '1959'],
+    correct: 1,
+    timeLimit: 20,
+    points: 1000,
+  },
+]
+
+export const GAME_PLAYERS = [
+  { name: 'Alex', color: 'from-[#FFB52E] to-[#FF4F8B]', skill: 0.95 },
+  { name: 'Max', color: 'from-[#16D9FF] to-[#168CFF]', skill: 0.85 },
+  { name: 'Sarah', color: 'from-[#8B32FF] to-[#B832FF]', skill: 0.8 },
+  { name: 'Daniel', color: 'from-[#16D9A0] to-[#16D9FF]', skill: 0.7 },
+  { name: 'Mia', color: 'from-[#FF4F8B] to-[#B832FF]', skill: 0.65 },
+]

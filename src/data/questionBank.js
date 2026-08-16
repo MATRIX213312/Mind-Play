@@ -1,0 +1,150 @@
+export const QUESTION_BANK = {
+  science: [
+    { text: 'Which planet is known as the Red Planet?', options: ['Venus', 'Mars', 'Jupiter', 'Saturn'], correct: 1 },
+    { text: 'What is the chemical symbol for gold?', options: ['Go', 'Gd', 'Au', 'Ag'], correct: 2 },
+    { text: 'How many bones are in the adult human body?', options: ['206', '186', '226', '256'], correct: 0 },
+    { text: 'What gas do plants absorb from the air?', options: ['Oxygen', 'Nitrogen', 'Carbon dioxide', 'Hydrogen'], correct: 2 },
+    { text: 'What is the hardest natural substance on Earth?', options: ['Diamond', 'Titanium', 'Quartz', 'Granite'], correct: 0 },
+    { text: 'Which force keeps us on the ground?', options: ['Magnetism', 'Gravity', 'Friction', 'Inertia'], correct: 1 },
+    { text: 'What is the largest organ of the human body?', options: ['Liver', 'Brain', 'Skin', 'Heart'], correct: 2 },
+    { text: 'How many planets are in our solar system?', options: ['7', '8', '9', '10'], correct: 1 },
+    { text: 'What do bees produce?', options: ['Silk', 'Honey', 'Wax only', 'Milk'], correct: 1 },
+    { text: 'What is H2O commonly known as?', options: ['Salt', 'Water', 'Sugar', 'Air'], correct: 1 },
+  ],
+  math: [
+    { text: 'What is 12 × 8?', options: ['96', '84', '108', '88'], correct: 0 },
+    { text: 'What is the value of pi to two decimals?', options: ['3.12', '3.14', '3.16', '3.18'], correct: 1 },
+    { text: 'What is 25% of 200?', options: ['25', '40', '50', '75'], correct: 2 },
+    { text: 'What is the square root of 144?', options: ['10', '11', '12', '14'], correct: 2 },
+    { text: 'What is 7 + 7 × 7?', options: ['98', '56', '49', '42'], correct: 1 },
+    { text: 'How many sides does a hexagon have?', options: ['5', '6', '7', '8'], correct: 1 },
+    { text: 'What is 2 to the power of 10?', options: ['512', '1024', '2048', '256'], correct: 1 },
+    { text: 'What is the sum of the angles in a triangle?', options: ['90°', '180°', '270°', '360°'], correct: 1 },
+    { text: 'What is 15% of 60?', options: ['6', '7.5', '9', '12'], correct: 2 },
+    { text: 'Which number is prime?', options: ['21', '27', '29', '33'], correct: 2 },
+  ],
+  programming: [
+    { text: 'What does HTML stand for?', options: ['HyperText Markup Language', 'HighTech Modern Language', 'Hyperlink Text Management Language', 'Home Tool Markup Language'], correct: 0 },
+    { text: 'Which language is known as the language of the web?', options: ['Python', 'JavaScript', 'C++', 'Java'], correct: 1 },
+    { text: 'What does CSS stand for?', options: ['Creative Style Sheets', 'Cascading Style Sheets', 'Computer Styled Sections', 'Colorful Style System'], correct: 1 },
+    { text: 'What is an array?', options: ['A data structure that stores a collection of items', 'A type of loop', 'A function', 'An error type'], correct: 0 },
+    { text: 'What symbol is used for comments in JavaScript?', options: ['//', '##', '<!--', '%%'], correct: 0 },
+    { text: 'What does "API" stand for?', options: ['Application Programming Interface', 'Automated Program Integration', 'Advanced Process Index', 'Application Process Input'], correct: 0 },
+    { text: 'Which data structure works on FIFO?', options: ['Stack', 'Queue', 'Tree', 'Graph'], correct: 1 },
+    { text: 'What is Git used for?', options: ['Version control', 'Web hosting', 'Database management', 'Testing only'], correct: 0 },
+    { text: 'What does SQL stand for?', options: ['Structured Query Language', 'Simple Question Language', 'Sequential Query Logic', 'Standard Quality Language'], correct: 0 },
+    { text: 'Which operator checks equality in JavaScript?', options: ['=', '==', '!=', '=>'], correct: 1 },
+  ],
+  history: [
+    { text: 'Who painted the Mona Lisa?', options: ['Van Gogh', 'Picasso', 'Leonardo da Vinci', 'Rembrandt'], correct: 2 },
+    { text: 'In which year did World War II end?', options: ['1943', '1944', '1945', '1946'], correct: 2 },
+    { text: 'Who was the first President of the United States?', options: ['Thomas Jefferson', 'George Washington', 'Abraham Lincoln', 'John Adams'], correct: 1 },
+    { text: 'The Great Wall is in which country?', options: ['Japan', 'India', 'China', 'Korea'], correct: 2 },
+    { text: 'Who discovered America in 1492?', options: ['Magellan', 'Columbus', 'Cook', 'Vespucci'], correct: 1 },
+    { text: 'The Titanic sank in which year?', options: ['1905', '1912', '1918', '1921'], correct: 1 },
+    { text: 'Which ancient civilization built the pyramids of Giza?', options: ['Romans', 'Greeks', 'Egyptians', 'Mayans'], correct: 2 },
+    { text: 'Who was known as the Iron Lady?', options: ['Margaret Thatcher', 'Queen Victoria', 'Angela Merkel', 'Indira Gandhi'], correct: 0 },
+    { text: 'The Berlin Wall fell in which year?', options: ['1985', '1987', '1989', '1991'], correct: 2 },
+    { text: 'Which empire was ruled by Julius Caesar?', options: ['Greek', 'Roman', 'Persian', 'Ottoman'], correct: 1 },
+  ],
+  geography: [
+    { text: 'What is the largest ocean on Earth?', options: ['Atlantic', 'Indian', 'Pacific', 'Arctic'], correct: 2 },
+    { text: 'What is the capital of France?', options: ['Lyon', 'Paris', 'Marseille', 'Nice'], correct: 1 },
+    { text: 'Which is the longest river in the world?', options: ['Amazon', 'Nile', 'Yangtze', 'Mississippi'], correct: 1 },
+    { text: 'Mount Everest is in which mountain range?', options: ['Alps', 'Andes', 'Himalayas', 'Rockies'], correct: 2 },
+    { text: 'What is the capital of Japan?', options: ['Osaka', 'Kyoto', 'Tokyo', 'Nagoya'], correct: 2 },
+    { text: 'Which country has the most people?', options: ['USA', 'India', 'China', 'Indonesia'], correct: 1 },
+    { text: 'The Sahara desert is in which continent?', options: ['Asia', 'Africa', 'Australia', 'South America'], correct: 1 },
+    { text: 'What is the smallest country in the world?', options: ['Monaco', 'Vatican City', 'Malta', 'Luxembourg'], correct: 1 },
+    { text: 'Which country is known as the Land of the Rising Sun?', options: ['China', 'Thailand', 'Japan', 'Korea'], correct: 2 },
+    { text: 'What is the capital of Canada?', options: ['Toronto', 'Vancouver', 'Ottawa', 'Montreal'], correct: 2 },
+  ],
+  english: [
+    { text: 'What is the past tense of "go"?', options: ['goed', 'went', 'gone', 'going'], correct: 1 },
+    { text: 'Choose the correct sentence:', options: ['He don\'t like it', 'He doesn\'t like it', 'He not like it', 'He doesn\'t likes it'], correct: 1 },
+    { text: 'What is a synonym for "happy"?', options: ['Sad', 'Joyful', 'Angry', 'Tired'], correct: 1 },
+    { text: 'Complete: "She ___ to school every day."', options: ['go', 'goes', 'going', 'gone'], correct: 1 },
+    { text: 'What is an antonym of "big"?', options: ['Large', 'Huge', 'Small', 'Giant'], correct: 2 },
+    { text: 'Choose the correct article: "___ apple a day..."', options: ['a', 'an', 'the', 'no article'], correct: 1 },
+    { text: 'What does "IDIOM" mean?', options: ['A slang word', 'A phrase with a figurative meaning', 'A grammar rule', 'A type of poem'], correct: 1 },
+    { text: 'Complete: "I have ___ finished my homework."', options: ['yet', 'just', 'ever', 'never'], correct: 1 },
+    { text: 'Which word is a noun?', options: ['Run', 'Quickly', 'Happiness', 'Beautiful'], correct: 2 },
+    { text: 'What is the plural of "child"?', options: ['childs', 'children', 'childes', 'childrens'], correct: 1 },
+  ],
+  technology: [
+    { text: 'Who created the iPhone?', options: ['Google', 'Samsung', 'Apple', 'Microsoft'], correct: 2 },
+    { text: 'What does "AI" stand for?', options: ['Automated Internet', 'Artificial Intelligence', 'Advanced Interface', 'Applied Input'], correct: 1 },
+    { text: 'Which company makes the Windows operating system?', options: ['Apple', 'Google', 'Microsoft', 'IBM'], correct: 2 },
+    { text: 'What does "Wi-Fi" allow you to do?', options: ['Connect wirelessly to the internet', 'Charge devices', 'Print documents', 'Record video'], correct: 0 },
+    { text: 'What is a "cloud" in tech?', options: ['Weather service', 'Remote servers over the internet', 'A type of screen', 'A cable'], correct: 1 },
+    { text: 'Which social media platform is known for short videos?', options: ['TikTok', 'LinkedIn', 'Reddit', 'Pinterest'], correct: 0 },
+    { text: 'What does "USB" stand for?', options: ['Universal Serial Bus', 'United System Board', 'Universal Signal Box', 'Uniform Storage Buffer'], correct: 0 },
+    { text: 'Which company developed ChatGPT?', options: ['Google', 'OpenAI', 'Meta', 'Microsoft'], correct: 1 },
+    { text: 'What does "VPN" protect?', options: ['Your internet connection and privacy', 'Your battery', 'Your screen', 'Your speakers'], correct: 0 },
+    { text: 'What is a "byte" made of?', options: ['4 bits', '8 bits', '16 bits', '32 bits'], correct: 1 },
+  ],
+  games: [
+    { text: 'Which game features a character named Mario?', options: ['Sonic', 'Super Mario', 'Zelda', 'Pokemon'], correct: 1 },
+    { text: 'What is the best-selling video game of all time?', options: ['GTA V', 'Minecraft', 'Tetris', 'Wii Sports'], correct: 1 },
+    { text: 'In chess, how many squares are on the board?', options: ['36', '49', '64', '81'], correct: 2 },
+    { text: 'Which game uses the phrase "It\'s-a me!"?', options: ['Mario', 'Luigi', 'Sonic', 'Crash'], correct: 0 },
+    { text: 'What does FPS stand for in gaming?', options: ['First Person Shooter', 'Frames Per Second', 'Fast Play System', 'Final Player Score'], correct: 1 },
+    { text: 'Which blocky game is known as a sandbox?', options: ['Fortnite', 'Minecraft', 'Roblox', 'Terraria'], correct: 1 },
+    { text: 'What is the famous yellow circle character in Pac-Man?', options: ['Ghost', 'Pac-Man', 'Blinky', 'Dot'], correct: 1 },
+    { text: 'Which console is made by Sony?', options: ['Xbox', 'PlayStation', 'Switch', 'Wii'], correct: 1 },
+    { text: 'In which game do you collect Pokéballs?', options: ['Zelda', 'Pokemon', 'Mario', 'Metroid'], correct: 1 },
+    { text: 'What does RPG stand for?', options: ['Real-time Player Game', 'Role-Playing Game', 'Rapid Progress Game', 'Random Play Generator'], correct: 1 },
+  ],
+  movies: [
+    { text: 'Which movie features a character named Jack on a sinking ship?', options: ['Titanic', 'Inception', 'Avatar', 'Jaws'], correct: 0 },
+    { text: 'Who played Iron Man in the MCU?', options: ['Chris Evans', 'Robert Downey Jr.', 'Chris Hemsworth', 'Mark Ruffalo'], correct: 1 },
+    { text: 'What is the highest-grossing movie of all time?', options: ['Avatar', 'Avengers: Endgame', 'Titanic', 'Star Wars'], correct: 0 },
+    { text: 'Which movie is about a boy wizard named Harry?', options: ['Lord of the Rings', 'Harry Potter', 'Narnia', 'Percy Jackson'], correct: 1 },
+    { text: 'Who directed Jurassic Park?', options: ['James Cameron', 'Steven Spielberg', 'George Lucas', 'Christopher Nolan'], correct: 1 },
+    { text: 'Which animated movie features a character named Elsa?', options: ['Moana', 'Frozen', 'Tangled', 'Coco'], correct: 1 },
+    { text: 'What does "Oscar" award?', options: ['Music', 'Movies', 'Books', 'Sports'], correct: 1 },
+    { text: 'Which movie has the quote "May the Force be with you"?', options: ['Star Wars', 'Star Trek', 'Guardians', 'Matrix'], correct: 0 },
+    { text: 'Who plays Neo in The Matrix?', options: ['Keanu Reeves', 'Tom Cruise', 'Brad Pitt', 'Will Smith'], correct: 0 },
+    { text: 'Which movie features a shark as the villain?', options: ['Jaws', 'Megalodon', 'Deep Blue Sea', 'Sharknado'], correct: 0 },
+  ],
+  music: [
+    { text: 'Who is known as the King of Pop?', options: ['Elvis Presley', 'Michael Jackson', 'Prince', 'Freddie Mercury'], correct: 1 },
+    { text: 'How many strings does a standard guitar have?', options: ['4', '5', '6', '7'], correct: 2 },
+    { text: 'Which band sang "Bohemian Rhapsody"?', options: ['The Beatles', 'Queen', 'Led Zeppelin', 'Pink Floyd'], correct: 1 },
+    { text: 'What is the highest female singing voice?', options: ['Alto', 'Soprano', 'Tenor', 'Mezzo'], correct: 1 },
+    { text: 'Who is known as the Queen of Pop?', options: ['Madonna', 'Beyoncé', 'Lady Gaga', 'Rihanna'], correct: 0 },
+    { text: 'How many keys does a piano have?', options: ['76', '88', '96', '108'], correct: 1 },
+    { text: 'Which genre originated in Jamaica?', options: ['Salsa', 'Reggae', 'Blues', 'Jazz'], correct: 1 },
+    { text: 'Who wrote the famous "Für Elise"?', options: ['Mozart', 'Beethoven', 'Bach', 'Chopin'], correct: 1 },
+    { text: 'What instrument has 88 keys?', options: ['Organ', 'Piano', 'Accordion', 'Synthesizer'], correct: 1 },
+    { text: 'The Beatles are from which city?', options: ['London', 'Liverpool', 'Manchester', 'Dublin'], correct: 1 },
+  ],
+  general: [
+    { text: 'How many continents are there?', options: ['5', '6', '7', '8'], correct: 2 },
+    { text: 'What color do you get mixing blue and yellow?', options: ['Green', 'Purple', 'Orange', 'Red'], correct: 0 },
+    { text: 'How many days are in a leap year?', options: ['364', '365', '366', '367'], correct: 2 },
+    { text: 'What is the largest land animal?', options: ['Rhino', 'Elephant', 'Giraffe', 'Hippo'], correct: 1 },
+    { text: 'How many legs does a spider have?', options: ['6', '8', '10', '12'], correct: 1 },
+    { text: 'What do you call a baby dog?', options: ['Kitten', 'Puppy', 'Cub', 'Foal'], correct: 1 },
+    { text: 'Which direction does the sun rise?', options: ['West', 'East', 'North', 'South'], correct: 1 },
+    { text: 'How many minutes are in an hour?', options: ['30', '45', '60', '90'], correct: 2 },
+    { text: 'What is the national sport of Japan?', options: ['Karate', 'Sumo', 'Judo', 'Kendo'], correct: 1 },
+    { text: 'Which of these is a fruit?', options: ['Carrot', 'Tomato', 'Potato', 'Onion'], correct: 1 },
+  ],
+}
+
+export const questionsForCategory = (categoryId, count = 10, seed = 0) => {
+  const pool = QUESTION_BANK[categoryId] || QUESTION_BANK.general
+  // deterministic seeded shuffle (different game = different order)
+  const shuffled = [...pool]
+  let s = seed * 2654435761
+  const rand = () => {
+    s = (s * 1664525 + 1013904223) % 4294967296
+    return s / 4294967296
+  }
+  for (let i = shuffled.length - 1; i > 0; i--) {
+    const j = Math.floor(rand() * (i + 1))
+    ;[shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]]
+  }
+  return shuffled.slice(0, Math.min(count, shuffled.length))
+}

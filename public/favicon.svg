@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="brainL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B32FF"/>
+      <stop offset="1" stop-color="#B832FF"/>
+    </linearGradient>
+    <linearGradient id="brainR" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#16D9FF"/>
+      <stop offset="1" stop-color="#168CFF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Brain left half (purple) -->
+  <path d="M32 22c-2.5-7-10.5-8.5-15.5-4C10 22.5 10.5 32 16.5 35.5 12.5 41.5 17 49.5 23 47.5 23.5 53.5 30 55.5 32 51.5z"
+        fill="url(#brainL)"/>
+  <!-- Brain folds left -->
+  <path d="M17 30c2.5-2 6-2.5 8-1M18 36c3-1.5 6.5-1 8.5 1M21 42c2.5 1.5 5.5 1 7.5-.5"
+        fill="none" stroke="#E5B8FF" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+  <!-- Brain right half (cyan) -->
+  <path d="M32 22c2.5-7 10.5-8.5 15.5-4C54 22.5 53.5 32 47.5 35.5 51.5 41.5 47 49.5 41 47.5 40.5 53.5 34 55.5 32 51.5z"
+        fill="url(#brainR)"/>
+  <!-- Brain folds right -->
+  <path d="M47 30c-2.5-2-6-2.5-8-1M46 36c-3-1.5-6.5-1-8.5 1M43 42c-2.5 1.5-5.5 1-7.5-.5"
+        fill="none" stroke="#B8EFFF" stroke-width="1.6" stroke-linecap="round" opacity="0.85"/>
+  <!-- Play triangle (white), left edge on the cleft -->
+  <path d="M29.5 27.5 41 34.5 29.5 41.5z" fill="#ffffff" stroke="#ffffff" stroke-linejoin="round"/>
+  <!-- Controller body (dark navy) -->
+  <rect x="10" y="40" width="44" height="20" rx="9.5" fill="#071A3D"/>
+  <!-- D-pad (white plus) -->
+  <rect x="20.2" y="45.2" width="3.6" height="9.6" rx="1.2" fill="#ffffff"/>
+  <rect x="17.2" y="48.2" width="9.6" height="3.6" rx="1.2" fill="#ffffff"/>
+  <!-- Face buttons diamond: blue top, red left, orange bottom, green right -->
+  <circle cx="46.5" cy="45.5" r="2.7" fill="#168CFF"/>
+  <circle cx="42.5" cy="49.5" r="2.7" fill="#FF4F8B"/>
+  <circle cx="46.5" cy="53.5" r="2.7" fill="#FFB52E"/>
+  <circle cx="50.5" cy="49.5" r="2.7" fill="#16D9A0"/>
+</svg>
